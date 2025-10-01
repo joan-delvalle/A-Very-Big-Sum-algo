@@ -1,1 +1,1 @@
-# A-Very-Big-Sum-algo
+# A-Very-Big-Sum-algo This program reads a list of very large integers, adds them all together using the aVeryBigSum function, and prints the total. It uses long instead of int so it can handle sums that go beyond the normal integer limit.
